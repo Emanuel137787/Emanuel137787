@@ -1,6 +1,8 @@
-# Emanuel Lekatoo
+# Emanuel Sintila Lekatoo
 
-Electrical and electronic engineer from Kenya. I studied at Strathmore University and work on off-grid solar design and connected embedded systems.
+Electrical and electronics engineer in Nairobi, Kenya, focused on renewable energy for rural communities. I graduated from Strathmore University in 2026 with Second Class Honours, Upper Division.
+
+I'm looking for roles in solar and renewable energy, power systems and electrical engineering.
 
 ## Projects
 
@@ -14,9 +16,18 @@ An ESP32 prototype that monitors temperature, humidity, air quality and movement
 
 `ESP32` `C++` `MQTT` `Node-RED` `InfluxDB`
 
+### Solar-powered cereal dryer
+A low-cost grain dryer for smallholder farmers, with automatic control. Silver Award, EFA Design Challenge, 2024.
+
+## Experience
+
+- **Electrical Engineering Intern, Central Electricals International (2025).** Installed wiring, lighting and power outlets in a seventeen-storey residential building, and helped plan its main electrical room.
+- **Engineering Labs Intern, Strathmore University (2025–2026).** Set up equipment and experiments for engineering classes.
+- **Work-based learning, National Cereals and Produce Board (2024).** Diagnosed and repaired faults in motors and control panels for grain handling.
+
 ## Tools
 
-- **Energy:** HOMER Pro, solar PV and battery sizing, load profiling
-- **Embedded:** ESP32, Arduino, MQTT, Node-RED, Wokwi
-- **Electronics:** KiCad schematic capture
+- **Energy and power:** HOMER Pro, MATLAB/Simulink, AutoCAD
+- **Embedded:** ESP32, Arduino, MQTT, Node-RED
+- **Electronics:** KiCad
 - **Software:** C++, Python
